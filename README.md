@@ -20,7 +20,8 @@ ________________________________________
 •	Serial DCE/DTE cable for WAN link<br>
 ________________________________________<br>
 # Network Topology Diagram
-<img width="637" height="245" alt="image" src="https://github.com/user-attachments/assets/c4c487f0-f76b-45e3-9b6e-b0be9499ec11" />
+<img width="1520" height="765" alt="image" src="https://github.com/user-attachments/assets/4c6efae5-4acb-4dee-a902-ff14e3311c93" />
+
 
 # Addressing Table
 Device	Interface	IP Address	Subnet Mask	Default Gateway<br>
@@ -102,6 +103,8 @@ ________________________________________<br>
 •	Successful pings: PC-A → PC-B, PC-A → ISP Server<br>
 <img width="1017" height="637" alt="image" src="https://github.com/user-attachments/assets/27ce7901-f5bb-4e1e-9292-b56d1c3fc4c7" />
 <img width="1531" height="622" alt="image" src="https://github.com/user-attachments/assets/c8a88a9e-95fc-4cec-baed-bdd7a4a57a1d" />
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/b1d8adc4-a5c9-47c9-b9d1-4ee0f4871b84" />
 
 # Result
 The IPv4 subnetting scheme was successfully designed and implemented. Router, switches, and PCs were configured with correct addressing. Connectivity within LANs, across subnets, and to ISP devices was verified using ping and show commands.<br>
