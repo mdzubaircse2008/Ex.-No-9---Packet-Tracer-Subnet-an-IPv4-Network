@@ -1,5 +1,5 @@
 # Ex. No: 9 - Packet Tracer: Subnet an IPv4 Network
-# Date: ___________
+# Date: 09.12.2026
 ________________________________________ <br>
 # Objective
 Design, configure, and verify an IPv4 subnetting scheme in Cisco Packet Tracer.<br>
@@ -20,8 +20,8 @@ ________________________________________
 •	Serial DCE/DTE cable for WAN link<br>
 ________________________________________<br>
 # Network Topology Diagram
-(Insert your Packet Tracer screenshot showing CustomerRouter → LAN-A Switch → PC-A, CustomerRouter → LAN-B Switch → PC-B, and ISP side with Router, Switch, Workstation, Server, and Serial link.)<br>
-________________________________________<br>
+<img width="1917" height="865" alt="image" src="https://github.com/user-attachments/assets/72bf4fbf-93b7-4596-bc28-3097e639892b" />
+
 # Addressing Table
 Device	Interface	IP Address	Subnet Mask	Default Gateway<br>
 CustomerRouter	G0/0	(1st host of LAN-A subnet)	(Subnet mask)	N/A<br>
@@ -94,9 +94,15 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on CustomerRouter<br>
+<img width="1240" height="573" alt="image" src="https://github.com/user-attachments/assets/917bf643-507d-47b6-93b4-8625f9c3b03a" />
+
 •	show ip route<br>
+<img width="1176" height="915" alt="image" src="https://github.com/user-attachments/assets/75391b97-96a9-4827-912e-ad8902d5f48c" />
+
 •	Successful pings: PC-A → PC-B, PC-A → ISP Server<br>
-________________________________________<br>
+<img width="1017" height="637" alt="image" src="https://github.com/user-attachments/assets/27ce7901-f5bb-4e1e-9292-b56d1c3fc4c7" />
+<img width="1531" height="622" alt="image" src="https://github.com/user-attachments/assets/c8a88a9e-95fc-4cec-baed-bdd7a4a57a1d" />
+
 # Result
 The IPv4 subnetting scheme was successfully designed and implemented. Router, switches, and PCs were configured with correct addressing. Connectivity within LANs, across subnets, and to ISP devices was verified using ping and show commands.<br>
 
