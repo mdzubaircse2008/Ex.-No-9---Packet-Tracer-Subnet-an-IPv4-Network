@@ -20,7 +20,7 @@ ________________________________________
 •	Serial DCE/DTE cable for WAN link<br>
 ________________________________________<br>
 # Network Topology Diagram
-<img width="1917" height="865" alt="image" src="https://github.com/user-attachments/assets/72bf4fbf-93b7-4596-bc28-3097e639892b" />
+<img width="637" height="245" alt="image" src="https://github.com/user-attachments/assets/c4c487f0-f76b-45e3-9b6e-b0be9499ec11" />
 
 # Addressing Table
 Device	Interface	IP Address	Subnet Mask	Default Gateway<br>
